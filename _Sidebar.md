@@ -1,1 +1,1 @@
-* Home
+* [Home](https://github.com/KnedlikMCPE/IFR-Manual/wiki)
